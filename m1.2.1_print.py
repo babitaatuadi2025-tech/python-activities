@@ -1,0 +1,5 @@
+print ("hello world")
+print (3)
+print ("my name is atulya\n")
+print ("hello world",3)
+print ("my hobby is to play cricket", end = "-")
